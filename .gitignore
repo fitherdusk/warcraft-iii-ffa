@@ -1,0 +1,12 @@
+.build/
+__pycache__/
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+/*.bundle
+
+/release/*
+!/release/Warcraft-III-AP-FFA.zip
+!/release/(8)Last Man Standing - Eight Races.w3x
